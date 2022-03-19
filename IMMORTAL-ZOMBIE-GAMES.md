@@ -1,5 +1,3 @@
-# IMMORTAL ZOMBIE GAMES 
-
 <p align="center">
   <img src="https://github.com/GuillermoSH/proyecto-daw-ets/blob/main/Imagenes/Screenshot_5.png" width="25%" height="25%">
 </p>
