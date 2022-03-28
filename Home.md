@@ -1,4 +1,4 @@
-# 1. IMMORTAL ZOMBIE GAMES.-
+# 1. IMMORTAL ZOMBIE GAMES
 
 <div align="center">
 
