@@ -6,7 +6,7 @@
 
 </div>
 
-## DESCRIPCIÓN [ES]
+## DESCRIPCIÓN (ES)
 
 <div align="justify">
 Nos disponemos a la realización de este proyecto con mucha ilusión al llevarlo a cabo.
@@ -26,7 +26,7 @@ En definitiva, todos los elementos anteriormente nombrados salen ganando, la pá
   ~ o ~
 </div>
 
-## DESCRIPTION [EN]
+## DESCRIPTION (EN)
 
 <div align="justify">
 We are ready to perform this project with great enthusiasm to carry it out.
