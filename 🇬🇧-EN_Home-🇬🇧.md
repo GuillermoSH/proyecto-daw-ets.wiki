@@ -1,5 +1,3 @@
-# 1. IMMORTAL ZOMBIE GAMES
-
 <div align="center">
 
   [<img src="https://github.com/GuillermoSH/proyecto-daw-ets/blob/main/Imagenes/Immortal%20Zombie%20Games.png" width="100%"/>](https://github.com/GuillermoSH/proyecto-daw-ets/blob/main/Imagenes/Immortal%20Zombie%20Games.png)
