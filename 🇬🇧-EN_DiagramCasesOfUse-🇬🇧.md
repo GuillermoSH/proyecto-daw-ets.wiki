@@ -44,7 +44,7 @@
 
 ## Specification of use cases.-
 
-- To reject:
+- Reject:
 
 | **CU Use Cases** | **Reject** |
 | ------------- | ------------- |
