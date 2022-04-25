@@ -10,10 +10,10 @@ Este manual se ha realizado con el fin de facilitar una ayuda a todo aquel usuar
 
 **ÍNDICE:**
 
-- [Requisitos del sistema](https://github.com/GuillermoSH/proyecto-daw-ets/wiki/%F0%9F%87%AA%F0%9F%87%B8-ES_ManualUsuario-%F0%9F%87%AA%F0%9F%87%B8/_edit#requisitos-del-sistema-)
-  - [Hardware](https://github.com/GuillermoSH/proyecto-daw-ets/wiki/%F0%9F%87%AA%F0%9F%87%B8-ES_ManualUsuario-%F0%9F%87%AA%F0%9F%87%B8/_edit#hardware)
-  - [Software](https://github.com/GuillermoSH/proyecto-daw-ets/wiki/%F0%9F%87%AA%F0%9F%87%B8-ES_ManualUsuario-%F0%9F%87%AA%F0%9F%87%B8/_edit#software)
-- [Controles](https://github.com/GuillermoSH/proyecto-daw-ets/wiki/%F0%9F%87%AA%F0%9F%87%B8-ES_ManualUsuario-%F0%9F%87%AA%F0%9F%87%B8/_edit#controles-)
+- Requisitos del sistema
+  - Hardware
+  - Software
+- Controles
 
 # REQUISITOS DEL SISTEMA.-
 
