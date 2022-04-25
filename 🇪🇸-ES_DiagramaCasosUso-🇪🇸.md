@@ -6,7 +6,7 @@
 
 ## Especificación de actores.-
 
-- Usuario:
+#### Usuario:
 
 | **Actor** | **Usuario** |
 | ------------- | ------------- |
@@ -18,7 +18,7 @@
 | Autor | Guillermo y Jonathan |
 | Fecha | 24/03/2022 |
 
-- Desarrolladora:
+#### Desarrolladora:
 
 | **Actor** | **Desarrolladora** |
 | ------------- | ------------- |
@@ -30,7 +30,7 @@
 | Autor | Guillermo y Jonathan |
 | Fecha | 24/03/2022 |
 
-- Cliente:
+#### Cliente:
 
 | **Actor** | **Cliente** |
 | ------------- | ------------- |
@@ -44,7 +44,7 @@
 
 ## Especificación de casos de uso.-
 
-- Rechazar:
+#### Rechazar:
 
 | **Casos de Uso CU** | **Rechazar** |
 | ------------- | ------------- |
@@ -59,7 +59,7 @@
 | Autor | Guillermo y Jonathan |
 | Fecha | 24/03/2022 |
 
-- Aceptar:
+#### Aceptar:
 
 | **Casos de Uso CU** | **Aceptar** |
 | ------------- | ------------- |
@@ -74,7 +74,7 @@
 | Autor | Guillermo y Jonathan |
 | Fecha | 24/03/2022 |
 
-- Canjear:
+#### Canjear:
 
 | **Casos de Uso CU** | **Canjear** |
 | ------------- | ------------- |
@@ -89,7 +89,7 @@
 | Autor | Guillermo y Jonathan |
 | Fecha | 24/03/2022 |
 
-- Autentificar:
+#### Autentificar:
 
 | **Casos de Uso CU** | **Autentificar** |
 | ------------- | ------------- |
@@ -104,7 +104,7 @@
 | Autor | Guillermo y Jonathan |
 | Fecha | 24/03/2022 |
 
-- Tienda:
+#### Tienda:
 
 | **Casos de Uso CU** | **Tienda** |
 | ------------- | ------------- |
@@ -119,7 +119,7 @@
 | Autor | Guillermo y Jonathan |
 | Fecha | 24/03/2022 |
 
-- Publicitar Juego:
+#### Publicitar Juego:
 
 | **Casos de Uso CU** | **Publicitar Juego** |
 | ------------- | ------------- |
@@ -134,7 +134,7 @@
 | Autor | Guillermo y Jonathan |
 | Fecha | 24/03/2022 |
 
-- Ofrecer Juego:
+#### Ofrecer Juego:
 
 | **Casos de Uso CU** | **Publicitar Juego** |
 | ------------- | ------------- |
