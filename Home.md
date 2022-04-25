@@ -23,7 +23,7 @@
 
 - [DESCRIPTION (EN)](https://github.com/GuillermoSH/proyecto-daw-ets/wiki/%F0%9F%87%AC%F0%9F%87%A7-EN_Home-%F0%9F%87%AC%F0%9F%87%A7)
 - [USE CASES DIAGRAM (EN)](https://github.com/GuillermoSH/proyecto-daw-ets/wiki/%F0%9F%87%AC%F0%9F%87%A7-EN_DiagramCasesOfUse-%F0%9F%87%AC%F0%9F%87%A7)
-- [DIAGRAM OF CLASES (EN)](https://github.com/GuillermoSH/proyecto-daw-ets/wiki/%F0%9F%87%AC%F0%9F%87%A7-EN_DiagramOfClases-%F0%9F%87%AC%F0%9F%87%A7)
+- [DIAGRAM OF CLASSES (EN)](https://github.com/GuillermoSH/proyecto-daw-ets/wiki/%F0%9F%87%AC%F0%9F%87%A7-EN_DiagramOfClasses-%F0%9F%87%AC%F0%9F%87%A7)
 - [ENTITY-RELATIONSHIP DIAGRAM (EN)](https://github.com/GuillermoSH/proyecto-daw-ets/wiki/%F0%9F%87%AC%F0%9F%87%A7-EN_EntityRelationshipDiagram-%F0%9F%87%AC%F0%9F%87%A7)
 - [INSTALLATION MANUAL (EN)](https://github.com/GuillermoSH/proyecto-daw-ets/wiki/%F0%9F%87%AC%F0%9F%87%A7-EN_InstallationManual-%F0%9F%87%AC%F0%9F%87%A7)
 - [PROGRAMMER'S MANUAL (EN)](https://github.com/GuillermoSH/proyecto-daw-ets/wiki/%F0%9F%87%AC%F0%9F%87%A7-EN_Programmer'sManual-%F0%9F%87%AC%F0%9F%87%A7)
