@@ -6,7 +6,7 @@
 
 ## Specification of actors.-
 
-- User:
+#### User:
 
 | **Actor** | **User** |
 | ------------- | ------------- |
@@ -18,7 +18,7 @@
 | Author | Guillermo and Jonathan |
 | Date | 24/03/2022 |
 
-- Developer:
+#### Developer:
 
 | **Actor** | **Developer** |
 | ------------- | ------------- |
@@ -30,7 +30,7 @@
 | Author | Guillermo and Jonathan |
 | Date | 24/03/2022 |
 
-- Client:
+#### Client:
 
 | **Actor** | **Client** |
 | ------------- | ------------- |
@@ -44,7 +44,7 @@
 
 ## Specification of use cases.-
 
-- Reject:
+#### Reject:
 
 | **CU Use Cases** | **Reject** |
 | ------------- | ------------- |
@@ -59,7 +59,7 @@
 | Author | Guillermo and Jonathan |
 | Date | 24/03/2022 |
 
-- Accept:
+#### Accept:
 
 | **CU Use Cases** | **Accept** |
 | ------------- | ------------- |
@@ -74,7 +74,7 @@
 | Author | Guillermo and Jonathan |
 | Date | 24/03/2022 |
 
-- Redeem:
+#### Redeem:
 
 | **CU Use Cases** | **Redeem** |
 | ------------- | ------------- |
@@ -89,7 +89,7 @@
 | Author | Guillermo and Jonathan |
 | Date | 24/03/2022 |
 
-- Authenticate:
+#### Authenticate:
 
 | **CU Use Cases** | **Authenticate** |
 | ------------- | ------------- |
@@ -104,7 +104,7 @@
 | Author | Guillermo and Jonathan |
 | Date | 24/03/2022 |
 
-- Shop:
+#### Shop:
 
 | **CU Use Cases** | **Shop** |
 | ------------- | ------------- |
@@ -119,7 +119,7 @@
 | Author | Guillermo and Jonathan |
 | Date | 24/03/2022 |
 
-- Advertise Game:
+#### Advertise Game:
 
 | **CU Use Cases** | **Advertise Game** |
 | ------------- | ------------- |
@@ -134,7 +134,7 @@
 | Author | Guillermo and Jonathan |
 | Date | 24/03/2022 |
 
-- Offer Game:
+#### Offer Game:
 
 | **CU Use Cases** | **Offer Game** |
 | ------------- | ------------- |
