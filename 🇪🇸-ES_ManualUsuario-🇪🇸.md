@@ -1,6 +1,19 @@
+<div align="center">
+
+  [<img src="https://github.com/GuillermoSH/proyecto-daw-ets/blob/main/Imagenes/Immortal%20Zombie%20Games.png" width="100%"/>](https://github.com/GuillermoSH/proyecto-daw-ets/blob/main/Imagenes/Immortal%20Zombie%20Games.png)
+
+</div>
+
 # INTRODUCCIÓN.-
 
 Este manual se ha realizado con el fin de facilitar una ayuda a todo aquel usuario que quiera utilizar nuestra aplicación, y dar una idea básica de como realizar las diferentes acciones dentro de ella.
+
+**ÍNDICE:**
+
+- [Requisitos del sistema](https://github.com/GuillermoSH/proyecto-daw-ets/wiki/%F0%9F%87%AA%F0%9F%87%B8-ES_ManualUsuario-%F0%9F%87%AA%F0%9F%87%B8/_edit#requisitos-del-sistema-)
+  - [Hardware](https://github.com/GuillermoSH/proyecto-daw-ets/wiki/%F0%9F%87%AA%F0%9F%87%B8-ES_ManualUsuario-%F0%9F%87%AA%F0%9F%87%B8/_edit#hardware)
+  - [Software](https://github.com/GuillermoSH/proyecto-daw-ets/wiki/%F0%9F%87%AA%F0%9F%87%B8-ES_ManualUsuario-%F0%9F%87%AA%F0%9F%87%B8/_edit#software)
+- [Controles](https://github.com/GuillermoSH/proyecto-daw-ets/wiki/%F0%9F%87%AA%F0%9F%87%B8-ES_ManualUsuario-%F0%9F%87%AA%F0%9F%87%B8/_edit#controles-)
 
 # REQUISITOS DEL SISTEMA.-
 
