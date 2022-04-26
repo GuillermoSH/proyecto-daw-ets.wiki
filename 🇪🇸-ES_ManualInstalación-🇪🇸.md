@@ -4,9 +4,9 @@
   - Requisitos mínimos 
   - Requisitos recomendados
 - Instalación.-
-  - Windows.-
-  - MacOS.-
-  - Linux.-
+  - Windows
+  - MacOS
+  - Linux
 
 # Requisitos de hardware y software.-
 
