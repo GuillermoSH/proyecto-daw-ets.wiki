@@ -28,4 +28,10 @@ lo rodean, para su mejor comprensión , mejora del mismo o su posible mantenimie
 * MAVEN (versión 3.0.8).
 * Windows 10 o Linux Ubuntu.
 
+<h1>4)Diagrama DFD</h1>
+<a href="https://github.com/GuillermoSH/proyecto-daw-ets/blob/main/Imagenes/diagrama-de-flujo-estandar.jpg"></a>
+
+
+
+
 
