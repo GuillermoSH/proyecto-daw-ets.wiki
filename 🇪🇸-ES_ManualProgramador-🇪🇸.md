@@ -30,6 +30,24 @@ lo rodean, para su mejor comprensión , mejora del mismo o su posible mantenimie
 
 <h1>4)Diagrama DFD</h1>
 
+!["Diagrama de flujo de datos"](https://github.com/GuillermoSH/proyecto-daw-ets/blob/982a27056a690fa00ecb33e1c20bbe1c0c2b7988/Imagenes/M%25C3%25ADnyiu_GameFlow_interfaces.png)
+
+<h1>5)Diagrama Entidad Relación y normalización de la base de datos</h1>
+
+
+![alt text](https://github.com/GuillermoSH/proyecto-daw-ets/blob/main/Imagenes/DiagramaEntidadRelacion.png)
+
+<h1>6)Descripción de las tablas de la base de datos</h1>
+
+<h1>7)Definición y descripción de variables usadas en el sistema</h1>
+
+<h1>8)Diccionario de datos</h1>
+
+<h1>9)La descripción de módulos o procesos detallando Entrada-Proceso-Salida</h1>
+
+
+
+
 
 
 
