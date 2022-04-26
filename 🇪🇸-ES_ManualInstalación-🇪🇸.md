@@ -38,7 +38,7 @@
 | Java | JDK 1.8 , JRE 8 |
 | Maven | 3.0.8 |
 | BDD | Mysql |
-| IDE | Visual Code 1.44, NetBeans 8, IntelliJ 2020 |
+| IDE | Visual Code 1.66, NetBeans 10, IntelliJ 2022 |
 
 <h1>3)Instalación</h1>
 
