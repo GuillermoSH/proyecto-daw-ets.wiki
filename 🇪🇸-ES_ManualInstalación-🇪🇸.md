@@ -21,7 +21,7 @@
 | S.O. | Windows 10, MacOS 11 o Linux |
 | Java | JDK 1.8 , JRE 8 |
 | Maven | 3.0.8 |
-| BDD | Mysql |
+| BDD | MySQL |
 | IDE | Visual Code 1.44, NetBeans 8, IntelliJ 2020 |
 
 ## Requisitos Recomendados:
@@ -35,7 +35,7 @@
 | **S.O.** | Windows 10, MacOS 11 o Linux |
 | **Java** | JDK 1.8 , JRE 8 |
 | **Maven** | 3.0.8 |
-| **BDD** | Mysql |
+| **BDD** | MySQL |
 | **IDE** | Visual Code 1.66, NetBeans 10, IntelliJ 2022 |
 
 # Instalación.-
