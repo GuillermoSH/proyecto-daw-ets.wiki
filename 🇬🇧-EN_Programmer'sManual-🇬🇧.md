@@ -30,8 +30,8 @@ See the requirements on this [wiki page](https://github.com/GuillermoSH/proyecto
 # 5.Entity-Relationship Diagram and database normalization</h1>
 
 <div align="center">
-    <a href="https://github.com/GuillermoSH/proyecto-daw-ets/blob/main/Imagenes/DiagramaEntidadRelacion.png">
-    <img src="https://github.com/GuillermoSH/proyecto-daw-ets/blob/main/Imagenes/DiagramaEntidadRelacion.png" alt="DiagramaEntidadRelacion">
+    <a href="https://github.com/GuillermoSH/proyecto-daw-ets/blob/main/Imagenes/Entity-RelationshipDiagram.png">
+    <img src="https://github.com/GuillermoSH/proyecto-daw-ets/blob/main/Imagenes/Entity-RelationshipDiagram.png" alt="DiagramaEntidadRelacion">
     </a>
 </div>
 
