@@ -4,11 +4,11 @@
     2)Objetivos
     3)Requerimientos técnicos del sistema
     4)Diagrama DFD
-    Diagrama Entidad Relación y normalización de la base de datos
-    Descripción de las tablas de la base de datos
-    Definición y descripción de variables usadas en el sistema
-    Diccionario de datos
-    La descripción de módulos o procesos detallando Entrada-Proceso-Salida
+    5)Diagrama Entidad Relación y normalización de la base de datos
+    6)Descripción de las tablas de la base de datos
+    7)Definición y descripción de variables usadas en el sistema
+    8)Diccionario de datos
+    9)La descripción de módulos o procesos detallando Entrada-Proceso-Salida
 
 <h1>1)Introducción</h1>
 
@@ -29,7 +29,7 @@ lo rodean, para su mejor comprensión , mejora del mismo o su posible mantenimie
 * Windows 10 o Linux Ubuntu.
 
 <h1>4)Diagrama DFD</h1>
-<a href="https://github.com/GuillermoSH/proyecto-daw-ets/blob/main/Imagenes/diagrama-de-flujo-estandar.jpg"></a>
+
 
 
 
