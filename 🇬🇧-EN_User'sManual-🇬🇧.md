@@ -4,44 +4,14 @@
 
 </div>
 
-# INTRODUCTION.-
+# 1. Introduction.-
 
 This manual has been made in order to provide help to all those users who want to use our application, and to give a basic idea of ​​how to carry out the different actions in it.
 
-**INDEX:**
+# 2. SYSTEM REQUIREMENTS.-
 
-- System Requirements
-  - Hardware
-  - Software
-- Controls
+See the following [link](https://github.com/GuillermoSH/proyecto-daw-ets/wiki/%F0%9F%87%AC%F0%9F%87%A7-EN_InstallationManual-%F0%9F%87%AC%F0%9F%87%A7#1-hardware-and-software-requirements-).
 
-# SYSTEM REQUIREMENTS.-
-
-### HARDWARE:
-
-#### Minimum requirements:
-
-- CPU: 2 Ghz Dual Core
-- Memory: 1 GB of RAM
-- Graphics: Integrated
-- DirectX: 9.0c
-- Storage: 100MB of free space
-- Sound Card: any
-
-#### Recommended requirements:
-
-- CPU: 2.6 Ghz Dual Core or better
-- Memory: 2 GB of RAM
-- Graphics: GTX 550 or better
-- DirectX: 11
-- Storage: 500MB of free space
-- Sound Card: any
-
-### SOFTWARE:
-
-- SO: Windows 7 or better, Ubuntu 10.04 or better and macOS 10.12.6 or better
-- Java: SE 6
-
-# CONTROLS.-
+# 3. CONTROLS.-
 
 (explicación de los controles y acciones dentro del juego en inglés)
