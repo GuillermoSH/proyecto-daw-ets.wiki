@@ -8,10 +8,10 @@
 
 Este manual se ha realizado con el fin de facilitar una ayuda a todo aquel usuario que quiera utilizar nuestra aplicación, y dar una idea básica de como realizar las diferentes acciones dentro de ella.
 
-# 2. REQUISITOS DEL SISTEMA.-
+# 2. Requisitos del sistema.-
 
 Ver en el siguiente [enlace](https://github.com/GuillermoSH/proyecto-daw-ets/wiki/%F0%9F%87%AA%F0%9F%87%B8-ES_ManualInstalaci%C3%B3n-%F0%9F%87%AA%F0%9F%87%B8#1-requisitos-de-hardware-y-software-).
 
-# 3. CONTROLES.-
+# 3. Controles.-
 
 (explicacion de los controles y acciones dentro del juego)
