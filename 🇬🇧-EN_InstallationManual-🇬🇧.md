@@ -1,16 +1,6 @@
-# Index
+# 1. Hardware and software requirements.-
 
-- Hardware and software requirements.-
-  - Minimum requirements
-  - Recommended Requirements
-- Installation.-
-  - Windows
-  - Mac OS
-  - Linux
-
-# Hardware and software requirements.-
-
-## Minimum requirements:
+## 1.1. Minimum requirements:
 
 | Name | Definition |
 | ------------- | ------------- |
@@ -24,7 +14,7 @@
 | BDD | MySQL |
 | SDI | Visual Code 1.44, NetBeans 8, IntelliJ 2020 |
 
-## Recommended Requirements:
+## 1.2. Recommended Requirements:
 
 | Name | Definition |
 | ------------- | ------------- |
@@ -38,13 +28,13 @@
 | BDD | MySQL |
 | SDI | Visual Code 1.66, NetBeans 10, IntelliJ 2022 |
 
-# Installation.-
+# 2. Installation.-
 
 Through this [link](https://www.oracle.com/es/java/technologies/javase/javase8-archive-downloads.html#license-lightbox) you have all the files to download and install Java in the different S.O.
 
 Also with this [link](https://maven.apache.org/download.cgi) you have the files in compressed format for the download, decompression and installation of Maven.
 
-## Windows:
+## 2.1. Windows:
 
 We check with the `java -version` command our version of Java on our computer.
 
@@ -58,7 +48,7 @@ C:\apache-maven-3.8.3\bin
 
 With the `mvn -version` command we check if we have successfully completed our installation.
 
-## MacOS:
+## 2.2. MacOS:
 
 We check if we have Java installed on Mac with the `java -version` command.
 
@@ -68,7 +58,7 @@ Through the Maven download link we will attribute the relevant permissions with 
 chown -R root:yourusername Downloads/apache-maven*
 ```
 
-## Linux:
+## 2.3. Linux:
 
 We will proceed to use the following commands:
 
