@@ -12,7 +12,7 @@ surround it, for its better understanding, its improvement or its possible maint
 
 # 3.Technical system requirements.-
 
-See the requirements on this [wiki page](https://github.com/GuillermoSH/proyecto-daw-ets/wiki/%F0%9F%87%AC%F0%9F%87%A7-EN_InstallationManual-%F0%9F%87%AC%F0%9F%87%A7#hardware-and-software-requirements-) for more information. But there is a little summary here:
+See the requirements on this [wiki page](https://github.com/GuillermoSH/proyecto-daw-ets/wiki/%F0%9F%87%AC%F0%9F%87%A7-EN_InstallationManual-%F0%9F%87%AC%F0%9F%87%A7#hardware-and-software-requirements-) for more information. However, there is a little summary here:
 
 * JDK 8 onwards.
 * IDE (visual code).
@@ -27,11 +27,11 @@ See the requirements on this [wiki page](https://github.com/GuillermoSH/proyecto
     </a>
 </div>
 
-# 5.Entity-Relationship Diagram and database normalization</h1>
+# 5.Entity-Relationship Diagram and database normalization.-
 
 <div align="center">
     <a href="https://github.com/GuillermoSH/proyecto-daw-ets/blob/main/Imagenes/Entity-RelationshipDiagram.png">
-    <img src="https://github.com/GuillermoSH/proyecto-daw-ets/blob/main/Imagenes/Entity-RelationshipDiagram.png" alt="DiagramaEntidadRelacion">
+    <img src="https://github.com/GuillermoSH/proyecto-daw-ets/blob/main/Imagenes/Entity-RelationshipDiagram.png" alt="Entity-RelationshipDiagram">
     </a>
 </div>
 
