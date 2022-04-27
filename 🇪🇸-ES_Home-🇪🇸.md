@@ -4,7 +4,7 @@
 
 </div>
 
-## DESCRIPCIÓN (ES)
+---
 
 <div align="justify">
 Nos disponemos a la realización de este proyecto con mucha ilusión al llevarlo a cabo.
